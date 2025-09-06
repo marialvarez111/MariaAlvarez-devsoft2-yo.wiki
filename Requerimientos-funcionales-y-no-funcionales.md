@@ -10,8 +10,7 @@
 |-|-|-|
 |Debe permitir el uso de un boton de panico Fisico o Virtual.|El sistema debe permitir a los usuarios activar un botón físico o desde la aplicación móvil para enviar una señal inmediata a la central de monitoreo.|RF5|
 |-|-|-|
-|El sistema debe permitir definir las reglas de monitoreo personalizadas.|
-El sistema debe permitir a los usuarios configurar reglas específicas (ej. “si la puerta se abre de noche, enviar alerta”) para adaptar la seguridad a sus necesidades.|RF6|
+|El sistema debe permitir definir las reglas de monitoreo personalizadas.|El sistema debe permitir a los usuarios configurar reglas específicas (ej. “si la puerta se abre de noche, enviar alerta”) para adaptar la seguridad a sus necesidades.|RF6|
 |-|-|-|
 |El sistema debe de generar reportes de monitoreo.|El sistema debe generar reportes históricos de los eventos registrados, permitiendo consultas en diferentes rangos de fechas.|RF7|
 |-|-|-|
