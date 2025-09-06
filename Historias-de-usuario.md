@@ -1,23 +1,12 @@
 |HU|Como|Quiero|Para|Criterio de Aceptacion|
 |-|-|-|-|-|
-|HU1 Control de signos vitales|Familiar de un adulto mayor|recibir alertas si los signos vitales presentan anomalias|responder rapidamente y prevenir riesgos en su saliud| *La alerta debe generarse en menos de 5 segundos.
- *Debe indicar claramente qe signo vital esta fuera del rango normal.|
-|-|-|-|-|-|
-|HU2|||||
-|-|-|-|-|-|
-|HU3|||||
-|-|-|-|-|-|
-|HU4|||||
-|-|-|-|-|-|
-|HU5|||||
-|-|-|-|-|-|
-|HU6|||||
-|-|-|-|-|-|
-|HU7|||||
-|-|-|-|-|-|
-|HU8|||||
-|-|-|-|-|-|
-|HU9|||||
-|-|-|-|-|-|
-|HU10|||||
-|-|-|-|-|-|
+|HU1|Usuario|recibir alertas si los signos vitales presentan anomalias|responder rapidamente y prevenir riesgos en su saliud| *La alerta debe generarse en menos de 5 segundos. *Debe indicar claramente qe signo vital esta fuera del rango normal.|
+|HU2|Usuario|Quiero que el sistema detecte si una puerta abre o cierra.|Para detectar movimientos no autorizados|*La notificacion debe llegar en menos de 5 segundos.* Debe especificar la ubicacion del evento.|
+|HU3|Usuario|visualizar temperatura, humedad, CO₂, humo o gases|asegurar que el ambiente de mis espacios sea seguro|*Los valores deben actualizarse en tiempo real. *Si un parámetro supera el umbral, debe generarse una alerta automática.|
+|HU4|Usuario|Quiero que el sistema contacte a policía, bomberos o médicos automáticamente|recibir ayuda rápida en situaciones críticas|*La alerta debe enviarse a la autoridad en menos de 10 segundos. *Debe incluir la ubicación exacta y datos del cliente.|
+|HU5|Usuario|ativar un boton de panico cuando sea necesaio|notificar emergencias de inmediato a la central|*La señal debe recibirse en la central en menos de 2 segundos. *El usuario debe recibir confirmación de envío.|
+|HU6|Usuario|generar reportes de mis eventos de seguridad|revisar incidencias pasadas en periodos de tiempo definidos|*El reporte debe generarse en máximo 3 segundos. *Debe exportarse en PDF o visualizarse en la app.|
+|HU7|Usuario|definir reglas personalizadas|monitoreo|*Las reglas se activan y están operativas en ≤5 segundos después de su creación. *Puedo editar o eliminar reglas desde la app web/móvil.|
+|HU8|Usuario|Gestionar mis ubicaciones|ordenar cada evento primordial|*Las ubicaciones se crean/editan/eliminan en la app y se reflejan en ≤2 segundos. *Aparecen en un mapa con estado en tiempo real.|
+|HU9|Operador|auditar las acciones de otros operadores|tener todo en orden|*Los registros de auditoría son accesibles en ≤3 segundos. *Incluyen usuario, acción, timestamp y ubicación afectada.|
+|HU10|Operador|que cada señal enviada por sensores sea procesada en menos de 2 segundos| garantizar una atención inmediata a emergencias|*El sistema debe registrar la señal en máximo 2 segundos. *La señal debe aparecer en el panel del operador de inmediato.|
